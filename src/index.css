@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  /* Temporary visual style — replace when official brand colours are provided */
+  --gc-bg: #faf9f6;
+  --gc-surface: #f3f1ec;
+  --gc-card: #ffffff;
+  --gc-border: #e4e0d8;
+  --gc-ink: #1c1917;
+  --gc-muted: #57534e;
+  --gc-accent: #9a4306;
+  --gc-accent-hover: #7c3504;
+  --gc-accent-soft: #fef3c7;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}

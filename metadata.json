@@ -1,0 +1,6 @@
+{
+  "name": "Golden Crust",
+  "description": "Golden Crust restaurant in Mandi, Gurdaspur, Punjab — browse the menu, order online, call, or get directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
