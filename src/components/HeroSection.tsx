@@ -110,7 +110,7 @@ export function HeroSection({
                   className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-[#e4e0d8] bg-white px-4 py-2.5 text-sm font-semibold text-[#1c1917] whitespace-nowrap shrink-0 hover:bg-[#f3f1ec] transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9a4306]"
                 >
                   <UtensilsCrossed className="h-4 w-4 text-[#9a4306]" aria-hidden="true" />
-                  <span>View Menu</span>
+                  <span>Open Menu</span>
                 </a>
 
                 <a
